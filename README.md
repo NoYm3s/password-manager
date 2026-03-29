@@ -72,11 +72,20 @@ python -m pytest test_password_manager.py -v
 
 ## 📸 Скриншоты
 
+### Установка мастер-пароля
+![Установка мастер-пароля](screenshots/01_master_password.png)
+
 ### Главный экран
-![Главный экран](screenshots/main.png)
+![Главный экран](screenshots/02_main_empty.png)
 
 ### Генератор паролей
-![Генератор](screenshots/generator.png)
+![Генератор](screenshots/03_generator.png)
+
+### Проверка надежного пароля
+![Надежный пароль](screenshots/04_check_strong.png)
+
+### Проверка слабого пароля
+![Слабый пароль](screenshots/05_check_weak.png)
 
 ## 🛠️ Требования
 
